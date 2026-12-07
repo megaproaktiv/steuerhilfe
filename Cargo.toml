@@ -2,6 +2,9 @@
 name = "steuerhilfe"
 version = "0.1.0"
 edition = "2021"
+description = "Desktop-Helfer zum Vorbereiten der Einkommensteuererklärung (keine Steuerberatung)"
+repository = "https://github.com/megaproaktiv/steuerhilfe"
+readme = "readme.md"
 
 [dependencies]
 eframe = "0.32"
