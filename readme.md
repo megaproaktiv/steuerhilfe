@@ -62,3 +62,7 @@ Mit `steuerhilfe --screenshot bild.png` zeichnet die App ein Bild ihres Fensters
 ## Änderungen
 
 Siehe [changelog.md](changelog.md).
+
+## Lizenz
+
+[Apache License 2.0](LICENSE). Auch nach dieser Lizenz wird die Software „wie besehen“ und ohne Gewährleistung bereitgestellt.
